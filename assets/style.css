@@ -53,7 +53,7 @@ a{color:inherit;text-decoration:none}
 .cycle h3{color:var(--navy);font-size:22px}
 .q{color:var(--gold);font-weight:700;margin-bottom:6px}
 
-.demo-note{background:#FFF8E6;border:1px solid #F0DDAA;color:#7A5B12;border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:20px}
+.upd{color:var(--mut);font-size:14px;margin:-12px 0 20px}.upd b{color:var(--navy)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .tabs button{border:1px solid var(--line);background:#fff;padding:8px 18px;border-radius:30px;font-family:inherit;font-size:15px;cursor:pointer;color:var(--mut)}
 .tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -124,3 +124,22 @@ a{color:inherit;text-decoration:none}
  .hero{padding:80px 0 70px}
  .sec{padding:60px 0}
 }
+
+/* ===== Transitions ===== */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.hero-in>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}.hero-in>*:nth-child(5){animation-delay:.48s}.hero-in>*:nth-child(6){animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.glow{animation:float 9s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(-60px,-40px) scale(1.1)}}
+.card{animation:cardIn .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.grid{transition:opacity .25s}.grid.fade{opacity:0}
+.tabs button,.gov,.feat div,.vm div,.cats div,.cycle article{transition:all .25s ease}
+.feat div:hover,.vm div:hover,.cycle article:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,27,58,.08)}
+.nav{transition:box-shadow .3s}.nav.sc{box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.card .src{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--mut)}
+.card .src a{color:var(--gold);font-weight:700}
+.card .src a:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}

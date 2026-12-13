@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>دقيقة | DAQEEQA — منصة الأحداث والفعاليات في الأردن</title>
+<meta name="claude:search" content="Arabic right-to-left website for an events and festivals platform in Jordan. Visitors browse sample events, filter by governorate and category, read about the before-during-after coverage cycle and the digital archive, and scan a QR code to share the site. Navy, white and gold design. Similar to an events listing or city guide.">
+
 <meta name="description" content="دقيقة: منصة إعلامية رقمية تفاعلية لرصد ومتابعة وتوثيق الأحداث والفعاليات في المملكة الأردنية الهاشمية.">
 <meta property="og:title" content="دقيقة | DAQEEQA">
 <meta property="og:description" content="كل حدث إله موعد… وكل حدث إله حكاية.">
@@ -43,18 +45,18 @@
       <a href="#about" class="btn ghost">تعرّف على المشروع</a>
     </div>
     <div class="stats">
+      <div><b id="s-all">0</b><span>فعالية موثّقة</span></div>
+      <div><b id="s-up">0</b><span>قادمة</span></div>
+      <div><b id="s-now">0</b><span>يحدث الآن</span></div>
       <div><b>12</b><span>محافظة</span></div>
-      <div><b>8</b><span>تصنيفات</span></div>
-      <div><b>3</b><span>مراحل لكل حدث</span></div>
-      <div><b>∞</b><span>ذاكرة رقمية</span></div>
     </div>
   </div>
 </section>
 
 <section id="cycle" class="sec">
   <div class="wrap">
-    <h2 class="title"><small>دورة إعلامية متكاملة</small>نرافق الحدث في كل مراحله</h2>
-    <div class="cycle">
+    <h2 class="title rv"><small>دورة إعلامية متكاملة</small>نرافق الحدث في كل مراحله</h2>
+    <div class="cycle rv">
       <article><span class="n">01</span><h3>قبل الحدث</h3><p class="q">ماذا سيحدث؟</p><p>الموعد والمكان والجهة المنظمة والبرنامج والمشاركون وطريقة الحضور والتسجيل أو التذاكر.</p></article>
       <article class="mid"><span class="n">02</span><h3>أثناء الحدث</h3><p class="q">ماذا يحدث؟</p><p>متابعة صحفية للأنشطة والمستجدات والتغييرات على البرنامج والأخبار المرتبطة.</p></article>
       <article><span class="n">03</span><h3>بعد الحدث</h3><p class="q">ماذا حدث؟</p><p>حفظ الحدث في الأرشيف مع الأخبار والتقارير والصور والتغطيات التي توثّق أبرز محطاته.</p></article>
@@ -64,8 +66,8 @@
 
 <section id="events" class="sec alt">
   <div class="wrap">
-    <h2 class="title"><small>اكتشف</small>الفعاليات والأحداث</h2>
-    <p class="demo-note">⚠︎ الفعاليات المعروضة أمثلة تجريبية لتوضيح طريقة عمل المنصة، وتُستبدل بالبيانات الموثقة من مصادرها الرسمية.</p>
+    <h2 class="title rv"><small>اكتشف</small>الفعاليات والأحداث</h2>
+    <p class="upd">آخر تحديث للبيانات: <b id="upd"></b> · كل فعالية مرفقة بمصدرها، وحالتها تتحدّث تلقائيًا حسب التاريخ.</p>
     <div class="tabs" id="tabs">
       <button data-s="all" class="on">الكل</button>
       <button data-s="now">يحدث الآن</button>
@@ -84,14 +86,14 @@
 
 <section id="map" class="sec">
   <div class="wrap">
-    <h2 class="title"><small>اكتشف حسب المحافظة</small>الأردن كله… لا العاصمة وحدها</h2>
+    <h2 class="title rv"><small>اكتشف حسب المحافظة</small>الأردن كله… لا العاصمة وحدها</h2>
     <div class="govs" id="govs"></div>
   </div>
 </section>
 
 <section class="sec alt">
   <div class="wrap">
-    <h2 class="title"><small>التصنيفات</small>كل أنواع الأحداث</h2>
+    <h2 class="title rv"><small>التصنيفات</small>كل أنواع الأحداث</h2>
     <div class="cats" id="cats"></div>
   </div>
 </section>
@@ -99,11 +101,11 @@
 <section id="archive" class="sec dark">
   <div class="wrap two">
     <div>
-      <h2 class="title light"><small>الأرشيف الرقمي</small>ذاكرة الأحداث الأردنية</h2>
+      <h2 class="title rv light"><small>الأرشيف الرقمي</small>ذاكرة الأحداث الأردنية</h2>
       <p>لا يختفي الحدث بانتهاء موعده. في أرشيف «دقيقة» يستعرض الزائر النسخ السابقة للأحداث المتكررة حسب السنوات والمحافظات والتصنيفات، مع المعلومات والبرامج والأخبار والتغطيات لكل نسخة.</p>
       <p class="hint">ونميّز دائمًا بين <b>البرنامج المُعلن</b> قبل الفعالية، و<b>الأنشطة الموثّقة</b> صحفيًا بوصفها أنشطة نُفّذت فعلًا.</p>
     </div>
-    <div class="timeline">
+    <div class="timeline rv">
       <p class="tl-h">مثال: أرشيف مهرجان جرش</p>
       <div class="tl"><b>2026</b><span>المعلومات · البرنامج · الأخبار · التغطيات</span></div>
       <div class="tl"><b>2025</b><span>المعلومات · البرنامج · الأخبار · التغطيات</span></div>
@@ -115,8 +117,8 @@
 
 <section class="sec">
   <div class="wrap">
-    <h2 class="title"><small>الخدمات</small>ماذا تقدّم المنصة؟</h2>
-    <div class="feat">
+    <h2 class="title rv"><small>الخدمات</small>ماذا تقدّم المنصة؟</h2>
+    <div class="feat rv">
       <div><i>◷</i><h4>الفعاليات القادمة</h4><p>المواعيد والأماكن والتفاصيل الكاملة.</p></div>
       <div><i>◉</i><h4>يحدث الآن</h4><p>ما يُقام حاليًا في مختلف المحافظات.</p></div>
       <div><i>✦</i><h4>الأخبار والمستجدات</h4><p>إعلانات وتغيير مواعيد وتأجيل وإلغاء وبرامج.</p></div>
@@ -130,11 +132,11 @@
 <section class="sec alt">
   <div class="wrap two">
     <div>
-      <h2 class="title"><small>المشكلة</small>معلومات مبعثرة</h2>
+      <h2 class="title rv"><small>المشكلة</small>معلومات مبعثرة</h2>
       <p>تتوزع مواعيد الفعاليات وبرامجها وأخبارها بين مواقع الجهات ومنصات التواصل والمؤسسات الإعلامية، فيضطر الجمهور إلى البحث في أكثر من مصدر، ويصعب الرجوع إلى النسخ السابقة.</p>
     </div>
     <div>
-      <h2 class="title"><small>الحل</small>منصة واحدة موثّقة</h2>
+      <h2 class="title rv"><small>الحل</small>منصة واحدة موثّقة</h2>
       <p>تجمع «دقيقة» هذه المعلومات وتنظّمها في مكان واحد، مع توضيح مصدر كل معلومة وتاريخ نشرها أو تحديثها، والتمييز بين المعلومة الرسمية والخبر والتغطية الصحفية.</p>
     </div>
   </div>
@@ -142,8 +144,8 @@
 
 <section id="about" class="sec">
   <div class="wrap">
-    <h2 class="title"><small>من نحن</small>الهوية والرؤية</h2>
-    <div class="vm">
+    <h2 class="title rv"><small>من نحن</small>الهوية والرؤية</h2>
+    <div class="vm rv">
       <div><h4>الرؤية</h4><p>أن تصبح «دقيقة» مرجعًا رقميًا للأحداث والفعاليات في الأردن، ومصدرًا منظمًا لمعلوماتها وأخبارها وتوثيقها التاريخي.</p></div>
       <div><h4>الرسالة</h4><p>تسهيل وصول الجمهور إلى معلومات الأحداث الأردنية، ومتابعتها صحفيًا، والإسهام في بناء ذاكرة رقمية تحفظ تفاصيلها وتاريخها.</p></div>
       <div><h4>القيمة الإعلامية</h4><p>صحافة خدمية وإخبارية، وتغطية صحفية، وأرشفة رقمية، في منصة واحدة قابلة للبحث والتصفح.</p></div>
@@ -158,12 +160,12 @@
 <section id="share" class="sec dark">
   <div class="wrap share">
     <div>
-      <h2 class="title light"><small>شارك المنصة</small>امسح الرمز وافتح «دقيقة»</h2>
+      <h2 class="title rv light"><small>شارك المنصة</small>امسح الرمز وافتح «دقيقة»</h2>
       <p>رابط المنصة:</p>
       <a id="url" class="url" href="#"></a>
       <div class="hero-btns"><button class="btn gold" id="copy">نسخ الرابط</button><a class="btn ghost" id="dl" download="daqeeqa-qr.png">تنزيل الباركود</a></div>
     </div>
-    <div class="qr-card"><div id="qr"></div><span>DAQEEQA</span></div>
+    <div class="qr-card rv"><div id="qr"></div><span>DAQEEQA</span></div>
   </div>
 </section>
 
