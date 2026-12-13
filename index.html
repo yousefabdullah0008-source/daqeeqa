@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دقيقة | DAQEEQA — منصة الأحداث والفعاليات في الأردن</title>
+<meta name="description" content="دقيقة: منصة إعلامية رقمية تفاعلية لرصد ومتابعة وتوثيق الأحداث والفعاليات في المملكة الأردنية الهاشمية.">
+<meta property="og:title" content="دقيقة | DAQEEQA">
+<meta property="og:description" content="كل حدث إله موعد… وكل حدث إله حكاية.">
+<meta name="theme-color" content="#0B1B3A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand"><span class="mark">د</span><span><b>دقيقة</b><small>DAQEEQA</small></span></a>
+    <button class="burger" aria-label="القائمة" onclick="document.body.classList.toggle('menu')">☰</button>
+    <nav class="links">
+      <a href="#events">الفعاليات</a>
+      <a href="#cycle">كيف نعمل</a>
+      <a href="#map">المحافظات</a>
+      <a href="#archive">الأرشيف</a>
+      <a href="#about">من نحن</a>
+      <a href="#share" class="cta-sm">شارك المنصة</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="glow"></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow">منصة إعلامية رقمية تفاعلية · المملكة الأردنية الهاشمية</p>
+    <h1>دقيقة<span>DAQEEQA</span></h1>
+    <p class="slogan">كل حدث إله موعد… <em>وكل حدث إله حكاية.</em></p>
+    <p class="lead">مرجع رقمي موحّد يرصد الأحداث والفعاليات في محافظات المملكة الاثنتي عشرة، يتابعها صحفيًا، ويوثّقها في أرشيف يحفظ ذاكرتها.</p>
+    <div class="hero-btns">
+      <a href="#events" class="btn gold">استكشف الفعاليات</a>
+      <a href="#about" class="btn ghost">تعرّف على المشروع</a>
+    </div>
+    <div class="stats">
+      <div><b>12</b><span>محافظة</span></div>
+      <div><b>8</b><span>تصنيفات</span></div>
+      <div><b>3</b><span>مراحل لكل حدث</span></div>
+      <div><b>∞</b><span>ذاكرة رقمية</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="cycle" class="sec">
+  <div class="wrap">
+    <h2 class="title"><small>دورة إعلامية متكاملة</small>نرافق الحدث في كل مراحله</h2>
+    <div class="cycle">
+      <article><span class="n">01</span><h3>قبل الحدث</h3><p class="q">ماذا سيحدث؟</p><p>الموعد والمكان والجهة المنظمة والبرنامج والمشاركون وطريقة الحضور والتسجيل أو التذاكر.</p></article>
+      <article class="mid"><span class="n">02</span><h3>أثناء الحدث</h3><p class="q">ماذا يحدث؟</p><p>متابعة صحفية للأنشطة والمستجدات والتغييرات على البرنامج والأخبار المرتبطة.</p></article>
+      <article><span class="n">03</span><h3>بعد الحدث</h3><p class="q">ماذا حدث؟</p><p>حفظ الحدث في الأرشيف مع الأخبار والتقارير والصور والتغطيات التي توثّق أبرز محطاته.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="events" class="sec alt">
+  <div class="wrap">
+    <h2 class="title"><small>اكتشف</small>الفعاليات والأحداث</h2>
+    <p class="demo-note">⚠︎ الفعاليات المعروضة أمثلة تجريبية لتوضيح طريقة عمل المنصة، وتُستبدل بالبيانات الموثقة من مصادرها الرسمية.</p>
+    <div class="tabs" id="tabs">
+      <button data-s="all" class="on">الكل</button>
+      <button data-s="now">يحدث الآن</button>
+      <button data-s="upcoming">القادمة</button>
+      <button data-s="past">الأرشيف</button>
+    </div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="ابحث عن حدث…">
+      <select id="fg"><option value="">كل المحافظات</option></select>
+      <select id="fc"><option value="">كل التصنيفات</option></select>
+    </div>
+    <div class="grid" id="list"></div>
+    <p class="empty" id="empty" hidden>لا توجد نتائج مطابقة.</p>
+  </div>
+</section>
+
+<section id="map" class="sec">
+  <div class="wrap">
+    <h2 class="title"><small>اكتشف حسب المحافظة</small>الأردن كله… لا العاصمة وحدها</h2>
+    <div class="govs" id="govs"></div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <h2 class="title"><small>التصنيفات</small>كل أنواع الأحداث</h2>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<section id="archive" class="sec dark">
+  <div class="wrap two">
+    <div>
+      <h2 class="title light"><small>الأرشيف الرقمي</small>ذاكرة الأحداث الأردنية</h2>
+      <p>لا يختفي الحدث بانتهاء موعده. في أرشيف «دقيقة» يستعرض الزائر النسخ السابقة للأحداث المتكررة حسب السنوات والمحافظات والتصنيفات، مع المعلومات والبرامج والأخبار والتغطيات لكل نسخة.</p>
+      <p class="hint">ونميّز دائمًا بين <b>البرنامج المُعلن</b> قبل الفعالية، و<b>الأنشطة الموثّقة</b> صحفيًا بوصفها أنشطة نُفّذت فعلًا.</p>
+    </div>
+    <div class="timeline">
+      <p class="tl-h">مثال: أرشيف مهرجان جرش</p>
+      <div class="tl"><b>2026</b><span>المعلومات · البرنامج · الأخبار · التغطيات</span></div>
+      <div class="tl"><b>2025</b><span>المعلومات · البرنامج · الأخبار · التغطيات</span></div>
+      <div class="tl"><b>2024</b><span>المعلومات · البرنامج · الأخبار · التغطيات</span></div>
+      <div class="tl"><b>2023</b><span>المعلومات · البرنامج · الأخبار · التغطيات</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2 class="title"><small>الخدمات</small>ماذا تقدّم المنصة؟</h2>
+    <div class="feat">
+      <div><i>◷</i><h4>الفعاليات القادمة</h4><p>المواعيد والأماكن والتفاصيل الكاملة.</p></div>
+      <div><i>◉</i><h4>يحدث الآن</h4><p>ما يُقام حاليًا في مختلف المحافظات.</p></div>
+      <div><i>✦</i><h4>الأخبار والمستجدات</h4><p>إعلانات وتغيير مواعيد وتأجيل وإلغاء وبرامج.</p></div>
+      <div><i>▣</i><h4>صفحة لكل حدث</h4><p>معلومات وبرنامج وأخبار وتغطيات في ملف واحد.</p></div>
+      <div><i>❖</i><h4>أرشيف منظّم</h4><p>حسب السنوات والمحافظات والتصنيفات.</p></div>
+      <div><i>⌕</i><h4>بحث وتصفية</h4><p>حسب المحافظة والنوع والتاريخ والسنة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap two">
+    <div>
+      <h2 class="title"><small>المشكلة</small>معلومات مبعثرة</h2>
+      <p>تتوزع مواعيد الفعاليات وبرامجها وأخبارها بين مواقع الجهات ومنصات التواصل والمؤسسات الإعلامية، فيضطر الجمهور إلى البحث في أكثر من مصدر، ويصعب الرجوع إلى النسخ السابقة.</p>
+    </div>
+    <div>
+      <h2 class="title"><small>الحل</small>منصة واحدة موثّقة</h2>
+      <p>تجمع «دقيقة» هذه المعلومات وتنظّمها في مكان واحد، مع توضيح مصدر كل معلومة وتاريخ نشرها أو تحديثها، والتمييز بين المعلومة الرسمية والخبر والتغطية الصحفية.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap">
+    <h2 class="title"><small>من نحن</small>الهوية والرؤية</h2>
+    <div class="vm">
+      <div><h4>الرؤية</h4><p>أن تصبح «دقيقة» مرجعًا رقميًا للأحداث والفعاليات في الأردن، ومصدرًا منظمًا لمعلوماتها وأخبارها وتوثيقها التاريخي.</p></div>
+      <div><h4>الرسالة</h4><p>تسهيل وصول الجمهور إلى معلومات الأحداث الأردنية، ومتابعتها صحفيًا، والإسهام في بناء ذاكرة رقمية تحفظ تفاصيلها وتاريخها.</p></div>
+      <div><h4>القيمة الإعلامية</h4><p>صحافة خدمية وإخبارية، وتغطية صحفية، وأرشفة رقمية، في منصة واحدة قابلة للبحث والتصفح.</p></div>
+    </div>
+    <h3 class="sub">لمن «دقيقة»؟</h3>
+    <div class="chips">
+      <span>المواطنون</span><span>الشباب وطلبة الجامعات</span><span>العائلات</span><span>محبّو الفن والثقافة والرياضة</span><span>السياح والزوار</span><span>الإعلاميون والباحثون</span><span>الجهات المنظمة</span>
+    </div>
+  </div>
+</section>
+
+<section id="share" class="sec dark">
+  <div class="wrap share">
+    <div>
+      <h2 class="title light"><small>شارك المنصة</small>امسح الرمز وافتح «دقيقة»</h2>
+      <p>رابط المنصة:</p>
+      <a id="url" class="url" href="#"></a>
+      <div class="hero-btns"><button class="btn gold" id="copy">نسخ الرابط</button><a class="btn ghost" id="dl" download="daqeeqa-qr.png">تنزيل الباركود</a></div>
+    </div>
+    <div class="qr-card"><div id="qr"></div><span>DAQEEQA</span></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="brand-f"><b>دقيقة</b> · DAQEEQA</p>
+    <p>تخبرك بما سيحدث، وتتابع معك ما يحدث، وتحفظ لك ما حدث.</p>
+    <p class="api">واجهة البيانات: <a href="api/events.json">api/events.json</a> · <a href="api/governorates.json">governorates</a> · <a href="api/categories.json">categories</a></p>
+    <p class="copy">© <span id="yr"></span> دقيقة — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
