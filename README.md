@@ -8,6 +8,11 @@
 
 ![Status](https://img.shields.io/badge/status-prototype-C9A24B) ![Language](https://img.shields.io/badge/lang-Arabic%20RTL-0B1B3A) ![Hosting](https://img.shields.io/badge/hosting-GitHub%20Pages-0B1B3A)
 
+
+🔗 **الموقع:** https://yousefabdullah0008-source.github.io/daqeeqa/
+
+<img src="assets/qr.png" width="180" alt="QR">
+
 </div>
 
 ---
